@@ -12,11 +12,11 @@ external-controller: 127.0.0.1:9090
 proxies:
   - name: "InstaBox-云电脑"
     type: vless
-    server: rude-parks-shout.loca.lt
+    server: overall-quarterly-bubble.ngrok-free.dev
     port: 443
     uuid: 1ffbbec6-d147-4d78-b7e0-1a0374193624
     tls: true
-    servername: rude-parks-shout.loca.lt
+    servername: overall-quarterly-bubble.ngrok-free.dev
     network: ws
     ws-opts:
       path: /vless
