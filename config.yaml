@@ -1,6 +1,6 @@
 # Clash 配置 - InstaBox 云电脑 VLESS 节点
-# 导入方法: Clash 里导入本地文件或添加订阅
-# 注意: trycloudflare 地址会在云电脑重启后变化, 变化后需要更新订阅
+# 订阅地址: https://raw.githubusercontent.com/lgg111/clash-config/main/config.yaml
+# 注意: 隧道地址会在云电脑重启后变化, 变化后需要更新订阅
 
 port: 7890
 socks-port: 7891
@@ -12,11 +12,11 @@ external-controller: 127.0.0.1:9090
 proxies:
   - name: "InstaBox-云电脑"
     type: vless
-    server: sold-feature-detect-draft.trycloudflare.com
+    server: rude-parks-shout.loca.lt
     port: 443
     uuid: 1ffbbec6-d147-4d78-b7e0-1a0374193624
     tls: true
-    servername: sold-feature-detect-draft.trycloudflare.com
+    servername: rude-parks-shout.loca.lt
     network: ws
     ws-opts:
       path: /vless
