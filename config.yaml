@@ -1,4 +1,4 @@
-# Clash 配置 - InstaBox 云电脑 VLESS 节点
+# Clash 配置 - InstaBox 云电脑 Trojan 节点
 # 订阅地址: https://raw.githubusercontent.com/lgg111/clash-config/main/config.yaml
 # 注意: 隧道地址会在云电脑重启后变化, 变化后需要更新订阅
 
@@ -11,15 +11,15 @@ external-controller: 127.0.0.1:9090
 
 proxies:
   - name: "InstaBox-云电脑"
-    type: vless
+    type: trojan
     server: overall-quarterly-bubble.ngrok-free.dev
     port: 443
-    uuid: 1ffbbec6-d147-4d78-b7e0-1a0374193624
+    password: 1ffbbec6-d147-4d78-b7e0-1a0374193624
     tls: true
-    servername: overall-quarterly-bubble.ngrok-free.dev
+    sni: overall-quarterly-bubble.ngrok-free.dev
     network: ws
     ws-opts:
-      path: /vless
+      path: /trojan
     udp: true
 
 proxy-groups:
